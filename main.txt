@@ -1,0 +1,1 @@
+{% set SECRET = 'jinja_default_secret' %}
